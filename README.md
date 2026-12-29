@@ -2,8 +2,6 @@
 
 **Hotelino** is a Flutter app concept for discovering hotels and exploring a simple booking experience. The project is built as a portfolio sample, with hotel information bundled locally in JSON.
 
-**Hotelino** یک نمونه اپلیکیشن فلاتر برای جست‌وجو و مشاهده هتل‌ها و تجربه اولیه رزرو است. اطلاعات هتل‌ها در نسخه فعلی به‌صورت محلی در فایل JSON نگهداری می‌شوند.
-
 ## Features
 
 - Persian-first interface with Persian date localization
