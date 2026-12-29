@@ -1,17 +1,37 @@
-# hotelino
+# Hotelino
 
-A new Flutter project.
+**Hotelino** is a Flutter app concept for discovering hotels and exploring a simple booking experience. The project is built as a portfolio sample, with hotel information bundled locally in JSON.
 
-## Getting Started
+**Hotelino** یک نمونه اپلیکیشن فلاتر برای جست‌وجو و مشاهده هتل‌ها و تجربه اولیه رزرو است. اطلاعات هتل‌ها در نسخه فعلی به‌صورت محلی در فایل JSON نگهداری می‌شوند.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Persian-first interface with Persian date localization
+- Onboarding and hotel discovery screens
+- Hotel details, favorites, and booking flow UI
+- Profile and saved preferences
+- Light and dark themes
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tech stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter and Dart
+- Provider for state management
+- Local JSON hotel data and `shared_preferences`
+- `flutter_map` for map-related UI
+
+## Run locally
+
+You need Flutter installed. From the project directory, run:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Download
+
+See the [v1.0.0 release](https://github.com/mahdiizakerii/hotelino/releases/tag/v1.0.0). The APK can be added to the release assets when ready.
+
+## Project structure
+
+The app is organized by feature under `lib/features/`, with shared theme, constants, and utilities under `lib/core/`. Hotel sample data and visual assets are in `assets/`.
